@@ -1,3 +1,1 @@
-EL proyecto tiene el proposito de resolver el porblema de que passa cuando queremos hacer quejas anonimas.
-Para esto se propone una solución en esquema de firma en anillo para verificar que si los usuarios realizarobn ciertas quejas sin neccidad de dar a conocer su identidad
-esto provee varios servicios criptograficos como lo son la autenticacion de usuarios con permisos para poder generar o en su caso  verificar quejas  asi como reconocer y validar quejas alteradas durante el viaje 
+EL proyecto tiene el proposito de resolver el problema de que pasa cuando queremos hacer quejas anonimas, para resolverlo se propone una solución en el esquema de firma en anillo de Abe, Okhubo y Susuki  para verificar que si los miembros de la empresa requieren hacer ciertas quejas estos no puedan ser identificados de ninguna forma sin embargo los miembros de la oficina son los unicos que pueden generar quejas sin excepción.
